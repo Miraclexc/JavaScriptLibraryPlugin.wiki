@@ -1,1 +1,1 @@
-Welcome to the JavaScriptLibraryPlugin wiki!
+插件使用教程：
