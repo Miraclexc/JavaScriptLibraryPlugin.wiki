@@ -2,3 +2,5 @@
 * Packages
 这个变量是指向Java类的，比如Bukkit类，在js中就是这样引用：Packages.org.bukkit.Bukkit  
 当然，每次引用都要写这么一长串代码肯定很乱，这时可以用变量来储存一下：var Bukkit = Packages.org.bukkit.Bukkit，这样代码使用这个变量时就相当于指向了Bukkit类  
+* Java  
+别误会，这并不是指向java包的变量，这是Nashorn引擎提供的一个连接Java与JavaScript的工具
